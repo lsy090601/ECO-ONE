@@ -1,0 +1,42 @@
+[
+  {
+    "id": "term_001",
+    "term": "인플레이션",
+    "definition": "화폐 가치가 하락하여 물가가 전반적으로 지속 상승하는 현상",
+    "coreKeywords": ["물가 상승", "화폐 가치 하락", "지속적"],
+    "category": "거시경제",
+    "difficulty": "easy"
+  },
+  {
+    "id": "term_002",
+    "term": "디플레이션",
+    "definition": "화폐 가치가 상승하여 물가가 전반적으로 지속 하락하는 현상",
+    "coreKeywords": ["물가 하락", "화폐 가치 상승", "지속적"],
+    "category": "거시경제",
+    "difficulty": "easy"
+  },
+  {
+    "id": "term_003",
+    "term": "GDP",
+    "definition": "일정 기간 동안 한 나라의 영토 내에서 생산된 모든 최종 상품과 서비스의 시장 가치",
+    "coreKeywords": ["국내 생산", "최종 상품", "시장 가치"],
+    "category": "거시경제",
+    "difficulty": "medium"
+  },
+  {
+    "id": "term_004",
+    "term": "공급과 수요",
+    "definition": "시장에서 상품의 공급량과 구매자의 수요량이 만나는 지점이 가격을 결정하는 원리",
+    "coreKeywords": ["공급", "수요", "가격 결정"],
+    "category": "미시경제",
+    "difficulty": "easy"
+  },
+  {
+    "id": "term_005",
+    "term": "이자율",
+    "definition": "돈을 빌릴 때 지불하는 비용으로, 보통 연 단위로 백분율로 표현되는 값",
+    "coreKeywords": ["차입 비용", "백분율", "연 단위"],
+    "category": "재무",
+    "difficulty": "easy"
+  }
+]
